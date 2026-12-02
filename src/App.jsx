@@ -12,9 +12,9 @@ import CookiePolicy from './components/CookiePolicy';
 import CookieNotice from './components/CookieNotice';
 
 function App() {
-  const [theme, setTheme] = useState(() => {
-    return localStorage.getItem('martin-theme') || 'dark';
-  });
+ const [theme, setTheme] = useState(() => {
+  return localStorage.getItem('martin-theme') || 'light';
+});
 
   useEffect(() => {
     document.documentElement.setAttribute('data-theme', theme);
