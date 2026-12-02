@@ -117,15 +117,18 @@ function Support() {
 
             <div className="footer-links">
 
-              <h3>QUICK LINKS</h3>
+  <h3>QUICK LINKS</h3>
 
-              <a href="#home">Home</a>
-              <a href="#about">About Martin</a>
-              <a href="#manifesto">Manifesto</a>
-              <a href="#your-voice">Your Voice</a>
-              <a href="#support">Support the Campaign</a>
+  <a href="#home">Home</a>
+  <a href="#about">About Martin</a>
+  <a href="#manifesto">Manifesto</a>
+  <a href="#your-voice">Your Voice</a>
+  <a href="#support">Support the Campaign</a>
 
-            </div>
+  <a href="/privacy-policy">Privacy Policy</a>
+  <a href="/cookie-policy">Cookie Policy</a>
+
+</div>
 
           {/* CONTACT */}
 
@@ -158,29 +161,57 @@ function Support() {
     FOLLOW THE CAMPAIGN
   </h3>
 
-  <div className="footer-socials">
-    <a href="#contact" aria-label="Facebook">FB</a>
-    <a href="#contact" aria-label="Instagram">IG</a>
-    <a href="#contact" aria-label="X">X</a>
-  </div>
+  
+<div className="footer-socials">
+
+  <a
+    href="https://www.facebook.com/Teamfusa"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Follow Martin Fusa on Facebook"
+  >
+    FB
+  </a>
+
+  <a
+    href="https://www.instagram.com/martin_fusa01"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Follow Martin Fusa on Instagram"
+  >
+    IG
+  </a>
+
+  <a
+    href="https://www.tiktok.com/@team.m_fusa"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Follow Martin Fusa on TikTok"
+  >
+    TT
+  </a>
+
+</div>
+
 
 </div>
 </div>
 
           {/* COPYRIGHT */}
 
-          <div className="footer-bottom">
+<div className="footer-bottom">
 
-            <p>
-              © {new Date().getFullYear()} Martin Fusa Campaign.
-              All rights reserved.
-            </p>
+  <p>
+    © {new Date().getFullYear()} Martin Fusa Campaign.
+    All rights reserved.
+  </p>
 
-            <a href="#home">
-              Back to top ↑
-            </a>
+  <p className="footer-credit">
+    Designed &amp; Developed by <strong>Angela Odhiambo</strong>
+  </p>
 
-          </div>
+</div>
+
 
         </div>
 

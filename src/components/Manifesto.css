@@ -293,3 +293,137 @@
     width: 100%;
   }
 }
+
+/* =========================================
+   MANIFESTO — LIGHT THEME
+========================================= */
+
+html[data-theme="light"] .manifesto-section {
+  background:
+    radial-gradient(
+      ellipse at 5% 90%,
+      rgba(23, 74, 134, 0.09),
+      transparent 35%
+    ),
+    radial-gradient(
+      ellipse at 95% 15%,
+      rgba(201, 45, 58, 0.06),
+      transparent 32%
+    ),
+    #FFFFFF;
+  color: #0B1F3A;
+}
+
+html[data-theme="light"] .manifesto-glow-blue {
+  background: rgba(36, 105, 190, 0.10);
+}
+
+html[data-theme="light"] .manifesto-glow-red {
+  background: rgba(201, 45, 58, 0.06);
+}
+
+/* HEADER */
+
+html[data-theme="light"] .manifesto-heading-group h2 {
+  color: #0B1F3A;
+}
+
+html[data-theme="light"] .manifesto-heading-group h2 span {
+  color: #174A86;
+}
+
+html[data-theme="light"] .manifesto-heading-group > p {
+  color: #52657D;
+}
+
+/* DOWNLOAD BUTTON */
+
+html[data-theme="light"] .manifesto-download {
+  color: #174A86;
+  background: rgba(242, 246, 251, 0.85);
+  border-color: rgba(23, 74, 134, 0.18);
+  box-shadow: 0 6px 18px rgba(11, 31, 58, 0.04);
+}
+
+html[data-theme="light"] .manifesto-download:hover {
+  color: #FFFFFF;
+  background: #174A86;
+  border-color: #174A86;
+}
+
+/* MANIFESTO CARDS */
+
+html[data-theme="light"] .manifesto-card {
+  background: rgba(255, 255, 255, 0.88);
+  border-color: rgba(23, 74, 134, 0.14);
+  box-shadow: 0 12px 30px rgba(11, 31, 58, 0.06);
+}
+
+html[data-theme="light"] .manifesto-card:hover {
+  border-color: rgba(23, 74, 134, 0.32);
+  box-shadow: 0 20px 40px rgba(11, 31, 58, 0.10);
+}
+
+html[data-theme="light"] .manifesto-icon {
+  background: linear-gradient(135deg, #2866A8, #174A86);
+  color: #FFFFFF;
+}
+
+html[data-theme="light"] .manifesto-number {
+  color: rgba(11, 31, 58, 0.35);
+}
+
+html[data-theme="light"] .manifesto-card h3 {
+  color: #0B1F3A;
+}
+
+html[data-theme="light"] .manifesto-card > p {
+  color: #52657D;
+}
+
+html[data-theme="light"] .manifesto-card-line {
+  border-bottom-color: rgba(23, 74, 134, 0.35);
+}
+
+/* FEATURED CARD */
+
+html[data-theme="light"] .manifesto-card-featured {
+  background: linear-gradient(
+    135deg,
+    rgba(23, 74, 134, 0.10),
+    rgba(201, 45, 58, 0.07)
+  );
+  border-color: rgba(23, 74, 134, 0.20);
+}
+
+/* SUPPORT CARD */
+
+html[data-theme="light"] .manifesto-support-card {
+  background: linear-gradient(
+    135deg,
+    #174A86,
+    #0B1F3A
+  );
+  border-color: rgba(23, 74, 134, 0.35);
+}
+
+html[data-theme="light"] .manifesto-support-card h3 {
+  color: #FFFFFF;
+}
+
+html[data-theme="light"] .manifesto-support-card > p {
+  color: #DCE8F8;
+}
+
+html[data-theme="light"] .manifesto-support-card .manifesto-number {
+  color: rgba(255, 255, 255, 0.55);
+}
+
+html[data-theme="light"] .manifesto-support-card .manifesto-card-line {
+  border-bottom-color: rgba(255, 255, 255, 0.45);
+}
+
+html[data-theme="light"] .manifesto-support-btn {
+  background: linear-gradient(135deg, #E04450, #C92D3A);
+  color: #FFFFFF;
+}

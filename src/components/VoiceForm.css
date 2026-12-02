@@ -300,3 +300,134 @@
   height: 1px;
   overflow: hidden;
 }
+
+/* =========================================
+   YOUR VOICE — LIGHT THEME
+========================================= */
+
+html[data-theme="light"] .voice-section {
+  background:
+    radial-gradient(
+      ellipse at 5% 15%,
+      rgba(201, 45, 58, 0.045),
+      transparent 35%
+    ),
+    radial-gradient(
+      ellipse at 95% 90%,
+      rgba(23, 74, 134, 0.09),
+      transparent 38%
+    ),
+    #F2F6FB;
+  color: #0B1F3A;
+}
+
+html[data-theme="light"] .voice-glow-red {
+  background: rgba(201, 45, 58, 0.06);
+}
+
+html[data-theme="light"] .voice-glow-blue {
+  background: rgba(23, 74, 134, 0.10);
+}
+
+/* LEFT CONTENT */
+
+html[data-theme="light"] .voice-content h2 {
+  color: #0B1F3A;
+}
+
+html[data-theme="light"] .voice-content h2 span {
+  color: #174A86;
+}
+
+html[data-theme="light"] .voice-content > p {
+  color: #52657D;
+}
+
+/* VOICE NOTE */
+
+html[data-theme="light"] .voice-note-icon {
+  background: linear-gradient(135deg, #2866A8, #174A86);
+}
+
+html[data-theme="light"] .voice-note h3 {
+  color: #0B1F3A;
+}
+
+html[data-theme="light"] .voice-note span {
+  color: #52657D;
+}
+
+/* FORM CONTAINER */
+
+html[data-theme="light"] .voice-form-wrapper {
+  background: rgba(255, 255, 255, 0.88);
+  border-color: rgba(23, 74, 134, 0.15);
+  box-shadow: 0 25px 65px rgba(11, 31, 58, 0.09);
+}
+
+/* FORM HEADER */
+
+html[data-theme="light"] .voice-form-label {
+  color: #174A86;
+}
+
+html[data-theme="light"] .voice-form-header p {
+  color: #52657D;
+}
+
+/* FORM FIELDS */
+
+html[data-theme="light"] .voice-field label {
+  color: #0B1F3A;
+}
+
+html[data-theme="light"] .voice-field input,
+html[data-theme="light"] .voice-field select,
+html[data-theme="light"] .voice-field textarea {
+  background: #F2F6FB;
+  color: #0B1F3A;
+  border: 1px solid rgba(23, 74, 134, 0.15);
+}
+
+html[data-theme="light"] .voice-field input::placeholder,
+html[data-theme="light"] .voice-field textarea::placeholder {
+  color: #8290A3;
+}
+
+html[data-theme="light"] .voice-field input:focus,
+html[data-theme="light"] .voice-field select:focus,
+html[data-theme="light"] .voice-field textarea:focus {
+  background: #FFFFFF;
+  border-color: #174A86;
+  box-shadow: 0 0 0 3px rgba(23, 74, 134, 0.12);
+}
+
+/* SUBMIT BUTTON */
+
+html[data-theme="light"] .voice-submit-btn {
+  background: linear-gradient(135deg, #E04450, #C92D3A);
+  color: #FFFFFF;
+  box-shadow: 0 9px 25px rgba(201, 45, 58, 0.16);
+}
+
+html[data-theme="light"] .voice-submit-btn:hover {
+  box-shadow: 0 13px 30px rgba(201, 45, 58, 0.24);
+}
+
+/* STATUS AND PRIVACY */
+
+html[data-theme="light"] .voice-status {
+  background: rgba(23, 74, 134, 0.07);
+  border-color: rgba(23, 74, 134, 0.18);
+  color: #174A86;
+}
+
+html[data-theme="light"] .voice-privacy-note {
+  color: #64748B;
+}
+
+/* CHECKBOX */
+
+html[data-theme="light"] .voice-field input[type="checkbox"] {
+  accent-color: #174A86;
+}

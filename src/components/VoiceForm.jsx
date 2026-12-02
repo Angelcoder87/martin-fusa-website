@@ -314,23 +314,32 @@ useEffect(() => {
 
             {/* PRIVACY CONSENT */}
 
-            <div className="voice-consent">
-              <input
-                type="checkbox"
-                id="privacy-consent"
-                name="consent"
-                checked={formData.consent}
-                onChange={handleChange}
-                required
-              />
+            
+{/* PRIVACY CONSENT */}
 
-              <label htmlFor="privacy-consent">
-                I have read and understood the{' '}
-                <a href="#privacy-notice">
-                  Privacy Notice
-                </a>.
-              </label>
-            </div>
+<div className="voice-consent">
+  <input
+    type="checkbox"
+    id="privacy-consent"
+    name="consent"
+    checked={formData.consent}
+    onChange={handleChange}
+    required
+  />
+
+  <label htmlFor="privacy-consent">
+    I have read and understood the{' '}
+    <a
+      href="/privacy-policy"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      Privacy Policy
+    </a>
+    {' '}and agree to the handling of my information as described.
+  </label>
+</div>
+
             <div
   ref={turnstileContainerRef}
   className="turnstile-container"
@@ -356,63 +365,6 @@ useEffect(() => {
             </p>
 
           </form>
-
-          {/* PRIVACY NOTICE */}
-
-          <details className="privacy-details" id="privacy-notice">
-            <summary>Privacy Notice</summary>
-
-            <div className="privacy-details-content">
-              <h3>Who is responsible for your information?</h3>
-              <p>
-                Martin Oyuga, popularly known as Martin Fusa,
-                is responsible for receiving and managing
-                information submitted through this website.
-              </p>
-
-              <h3>What information do we collect?</h3>
-              <p>
-                We collect your name, estate, topic of concern
-                and the message you provide.
-              </p>
-
-              <h3>How will your information be used?</h3>
-              <p>
-                Your information will be used to receive, review
-                and respond to community concerns and enquiries.
-              </p>
-
-              <h3>How long do we keep your information?</h3>
-              <p>
-                Submissions will generally be retained for up to
-                12 months. Information may be kept longer where
-                a concern remains unresolved or where retention
-                is otherwise legitimately necessary.
-              </p>
-
-              <h3>Will your information be shared?</h3>
-              <p>
-                Your information will not be sold. Access will
-                be limited to Martin and anyone he specifically
-                authorizes to help manage submissions.
-              </p>
-
-              <h3>Your privacy rights</h3>
-              <p>
-                You may contact Martin to ask about your personal
-                information, request access or correction, or
-                request deletion where applicable.
-              </p>
-
-              <h3>Privacy enquiries</h3>
-              <p>
-                Email:{' '}
-                <a href="mailto:oyugamartin@gmail.com">
-                  oyugamartin@gmail.com
-                </a>
-              </p>
-            </div>
-          </details>
 
         </motion.div>
 

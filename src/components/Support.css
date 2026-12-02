@@ -378,3 +378,111 @@
   font-size: 13px;
   opacity: 0.8;
 }
+
+/* =========================================
+   SUPPORT SECTION — LIGHT THEME
+========================================= */
+
+html[data-theme="light"] .support-section {
+  background:
+    radial-gradient(
+      ellipse at 10% 20%,
+      rgba(201, 45, 58, 0.05),
+      transparent 35%
+    ),
+    radial-gradient(
+      ellipse at 90% 80%,
+      rgba(23, 74, 134, 0.09),
+      transparent 38%
+    ),
+    #FFFFFF;
+}
+
+html[data-theme="light"] .support-glow {
+  background: rgba(23, 74, 134, 0.12);
+}
+
+/* SUPPORT BANNER */
+
+html[data-theme="light"] .support-banner {
+  background: linear-gradient(
+    115deg,
+    rgba(242, 246, 251, 0.97),
+    rgba(255, 255, 255, 0.94),
+    rgba(232, 241, 252, 0.92)
+  );
+  border-color: rgba(23, 74, 134, 0.16);
+  box-shadow: 0 25px 65px rgba(11, 31, 58, 0.09);
+}
+
+html[data-theme="light"] .support-eyebrow {
+  color: #C92D3A;
+}
+
+html[data-theme="light"] .support-content h2 {
+  color: #0B1F3A;
+}
+
+html[data-theme="light"] .support-content > p {
+  color: #52657D;
+}
+
+html[data-theme="light"] .support-options span {
+  color: #174A86;
+}
+
+html[data-theme="light"] .support-options svg {
+  color: #C92D3A;
+}
+
+/* SUPPORT BUTTON */
+
+html[data-theme="light"] .support-button {
+  background: linear-gradient(135deg, #E04450, #C92D3A);
+  color: #FFFFFF;
+  box-shadow: 0 10px 25px rgba(201, 45, 58, 0.17);
+}
+
+html[data-theme="light"] .support-button:hover {
+  box-shadow: 0 15px 35px rgba(201, 45, 58, 0.25);
+}
+
+/* M-PESA PANEL */
+
+html[data-theme="light"] .support-mpesa {
+  background: rgba(255, 255, 255, 0.82);
+  border-color: rgba(23, 74, 134, 0.16);
+  box-shadow: 0 8px 24px rgba(11, 31, 58, 0.05);
+}
+
+html[data-theme="light"] .mpesa-label {
+  color: #174A86;
+}
+
+html[data-theme="light"] .support-mpesa strong {
+  color: #0B1F3A;
+}
+
+html[data-theme="light"] .support-mpesa p {
+  color: #52657D;
+  opacity: 1;
+}
+
+.footer-credit {
+  color: #A8B1CB;
+  font-size: 10px;
+  text-align: center;
+}
+
+.footer-credit strong {
+  color: #FFFFFF;
+  font-weight: 700;
+}
+
+html[data-theme="light"] .footer-credit {
+  color: #A8B1CB;
+}
+
+html[data-theme="light"] .footer-credit strong {
+  color: #FFFFFF;
+}

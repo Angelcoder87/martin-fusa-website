@@ -177,6 +177,99 @@
   transform: translate(3px, -3px);
 }
 
+/* THEME TOGGLE */
+
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 43px;
+  height: 43px;
+  border: 1px solid rgba(36, 72, 216, 0.16);
+  border-radius: 14px;
+  background: rgba(240, 243, 255, 0.85);
+  color: #174A86;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.theme-toggle:hover {
+  background: #174A86;
+  color: #FFFFFF;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(23, 74, 134, 0.18);
+}
+
+.theme-toggle:focus-visible {
+  outline: 3px solid #C92D3A;
+  outline-offset: 3px;
+}
+
+/* DARK MODE NAVBAR */
+
+.theme-dark .navbar {
+  background: linear-gradient(
+    135deg,
+    rgba(12, 25, 53, 0.90),
+    rgba(15, 34, 70, 0.82)
+  );
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow:
+    0 8px 32px rgba(0, 0, 0, 0.25),
+    inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+
+.theme-dark .logo-tagline {
+  color: #AAB7D0;
+}
+
+.theme-dark .logo-tagline strong {
+  color: #FFFFFF;
+}
+
+.theme-dark .desktop-nav a {
+  color: #CBD5E8;
+}
+
+.theme-dark .desktop-nav a:hover {
+  color: #FFFFFF;
+}
+
+.theme-dark .theme-toggle {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.15);
+  color: #FACC15;
+}
+
+.theme-dark .theme-toggle:hover {
+  background: rgba(255, 255, 255, 0.16);
+}
+
+.theme-dark .mobile-menu-btn {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.15);
+  color: #FFFFFF;
+}
+
+.theme-dark .mobile-nav {
+  background: #0B1F3A;
+}
+
+.theme-dark .mobile-nav > a {
+  color: #FFFFFF;
+  border-bottom-color: rgba(255, 255, 255, 0.10);
+}
+
+.theme-dark .mobile-nav > a:hover {
+  color: #FF6575;
+}
+
+.theme-dark .mobile-nav-open {
+  border-top-color: rgba(255, 255, 255, 0.10);
+}
+
 /* MOBILE MENU BUTTON */
 
 .mobile-menu-btn {
@@ -221,10 +314,15 @@
     height: 76px;
   }
 
-  .desktop-nav,
-  .navbar-cta {
-    display: none;
-  }
+ .desktop-nav,
+.navbar-cta {
+  display: none;
+}
+
+.theme-toggle {
+  margin-left: auto;
+  margin-right: 12px;
+}
 
   .mobile-menu-btn {
     display: flex;

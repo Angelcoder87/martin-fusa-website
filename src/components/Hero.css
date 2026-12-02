@@ -636,3 +636,117 @@
   }
 }
 
+/* =========================================
+   HERO — LIGHT THEME
+========================================= */
+
+html[data-theme="light"] .hero {
+  background:
+    radial-gradient(
+      ellipse at 78% 45%,
+      rgba(36, 105, 190, 0.12),
+      transparent 38%
+    ),
+    radial-gradient(
+      ellipse at 5% 90%,
+      rgba(201, 45, 58, 0.07),
+      transparent 35%
+    ),
+    #FFFFFF;
+
+  color: #0B1F3A;
+}
+
+html[data-theme="light"] .hero::before {
+  opacity: 0.12;
+  background-image: radial-gradient(
+    rgba(23, 74, 134, 0.35) 0.6px,
+    transparent 0.6px
+  );
+}
+
+html[data-theme="light"] .hero-glow-blue {
+  background: rgba(36, 105, 190, 0.13);
+}
+
+html[data-theme="light"] .hero-glow-red {
+  background: rgba(201, 45, 58, 0.08);
+}
+
+/* Campaign label */
+
+html[data-theme="light"] .hero-label {
+  color: #174A86;
+  background: rgba(242, 246, 251, 0.85);
+  border-color: rgba(23, 74, 134, 0.16);
+  box-shadow: 0 5px 20px rgba(11, 31, 58, 0.04);
+}
+
+/* Candidate name */
+
+html[data-theme="light"] .hero-content h1,
+html[data-theme="light"] .hero-content h1 > span {
+  color: #0B1F3A;
+}
+
+html[data-theme="light"] .hero-period {
+  color: #C92D3A;
+}
+
+/* Campaign slogan */
+
+html[data-theme="light"] .hero-content h2 {
+  color: #174A86;
+}
+
+/* Supporting description */
+
+html[data-theme="light"] .hero-description {
+  color: #52657D;
+}
+
+/* Secondary button */
+
+html[data-theme="light"] .hero-btn-secondary {
+  color: #174A86;
+  background: rgba(255, 255, 255, 0.78);
+  border-color: rgba(23, 74, 134, 0.22);
+  box-shadow: 0 5px 20px rgba(11, 31, 58, 0.04);
+}
+
+html[data-theme="light"] .hero-btn-secondary:hover {
+  color: #0B1F3A;
+  background: #F2F6FB;
+  border-color: #174A86;
+}
+
+/* Campaign note */
+
+html[data-theme="light"] .hero-bottom-note {
+  color: #52657D;
+}
+
+/* Portrait decoration */
+
+html[data-theme="light"] .hero-image {
+  filter: drop-shadow(0 20px 35px rgba(11, 31, 58, 0.13));
+}
+
+html[data-theme="light"] .hero-visual::before {
+  border-color: rgba(23, 74, 134, 0.13);
+}
+
+/* Floating labels */
+
+html[data-theme="light"] .hero-image-bottom-label {
+  color: #FFFFFF;
+  background: rgba(11, 31, 58, 0.82);
+  border-color: rgba(255, 255, 255, 0.25);
+}
+
+/* Scroll indicator */
+
+html[data-theme="light"] .hero-scroll-indicator {
+  color: #52657D;
+}
+

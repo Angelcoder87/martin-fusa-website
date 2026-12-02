@@ -334,3 +334,122 @@
     font-size: 25px;
   }
 }
+
+/* =========================================
+   ABOUT SECTION — LIGHT THEME
+========================================= */
+
+html[data-theme="light"] .about-section {
+  background: #F2F6FB;
+  color: #0B1F3A;
+}
+
+html[data-theme="light"] .about-glow-blue {
+  background: rgba(36, 105, 190, 0.12);
+}
+
+html[data-theme="light"] .about-glow-red {
+  background: rgba(201, 45, 58, 0.07);
+}
+
+/* PROFILE CARD */
+
+html[data-theme="light"] .about-profile-card {
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.96),
+    rgba(232, 241, 252, 0.88)
+  );
+  border-color: rgba(23, 74, 134, 0.16);
+  box-shadow: 0 25px 65px rgba(11, 31, 58, 0.10);
+}
+
+html[data-theme="light"] .about-profile-tag {
+  color: #52657D;
+}
+
+html[data-theme="light"] .about-profile-label {
+  color: #174A86;
+}
+
+html[data-theme="light"] .about-profile-details h3 {
+  color: #0B1F3A;
+}
+
+html[data-theme="light"] .about-profile-nickname {
+  color: #52657D;
+}
+
+html[data-theme="light"] .about-profile-divider {
+  background: #C92D3A;
+}
+
+html[data-theme="light"] .about-profile-position {
+  color: #0B1F3A;
+}
+
+html[data-theme="light"] .about-profile-position span {
+  color: #52657D;
+}
+
+html[data-theme="light"] .about-profile-footer {
+  border-top-color: rgba(23, 74, 134, 0.14);
+  color: #174A86;
+}
+
+html[data-theme="light"] .about-profile-footer svg {
+  color: #C92D3A;
+}
+
+html[data-theme="light"] .about-profile-decoration {
+  border-color: rgba(23, 74, 134, 0.22);
+}
+
+/* SECTION CONTENT */
+
+html[data-theme="light"] .section-eyebrow {
+  color: #C92D3A;
+}
+
+html[data-theme="light"] .about-heading {
+  color: #0B1F3A;
+}
+
+html[data-theme="light"] .about-heading span {
+  color: #174A86;
+}
+
+html[data-theme="light"] .about-description p {
+  color: #52657D;
+}
+
+/* LEADERSHIP PILLARS */
+
+html[data-theme="light"] .about-pillar {
+  background: rgba(255, 255, 255, 0.82);
+  border: 1px solid rgba(23, 74, 134, 0.12);
+  box-shadow: 0 8px 24px rgba(11, 31, 58, 0.035);
+}
+
+html[data-theme="light"] .about-pillar:hover {
+  background: #FFFFFF;
+  border-color: rgba(23, 74, 134, 0.30);
+  box-shadow: 0 14px 30px rgba(11, 31, 58, 0.08);
+}
+
+html[data-theme="light"] .pillar-icon {
+  background: linear-gradient(135deg, #2866A8, #174A86);
+  color: #FFFFFF;
+}
+
+html[data-theme="light"] .pillar-number {
+  color: rgba(11, 31, 58, 0.30);
+}
+
+html[data-theme="light"] .about-pillar h3 {
+  color: #0B1F3A;
+}
+
+html[data-theme="light"] .about-pillar p {
+  color: #52657D;
+}
